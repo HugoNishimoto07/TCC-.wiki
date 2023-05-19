@@ -1,0 +1,3 @@
+Algoritmos preditivos de regressão como o ARIMA, usam de constante de frequências, ou médias móveis, para criar um modelo; um possível problema que pode surgir a desse fato são vieses que, mesmo relativamente pequenos em teoria, em prática seria acima do limite de tolerância, como vê-se na aplicação do ARIMA para predições na área criminológica.
+
+Usando os modelos pscicanalíticos de Maslow e Winnicot, para modelar uma potencial  motivação, com o uso de Cadeias de Markov, de modo a simular o processo de decisão de um indivíduo, espera-se gerar fatores funcionais, que, ao ligarem-se com a função regressiva do ARIMA, possa reduzir o viés visto para abaixo do limite de tolerância.
