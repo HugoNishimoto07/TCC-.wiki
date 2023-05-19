@@ -1,6 +1,6 @@
 # Wiki TCC 1
 
-Nesta wiki serão dispostos o nosso relatório adaptado, bem como nosso progresso no projeto em si.
+Nesta wiki conterá o nosso relatório adaptado, bem como nosso progresso no projeto em si.
 
 # Integrantes TCC:
 
