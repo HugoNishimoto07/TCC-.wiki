@@ -1,3 +1,5 @@
 Um problema atual quando se trata de qualquer algoritmo preditivo é o viés que pode surgir quando se tenta gerar um modelo que queira prever mais de um tipo de dado. Esse problema é prejudicial à sociedade quando se tenta aplicar tais algoritmos à campos como a análise criminológica, podendo levar à condenação de pessoas inocentes, apenas por fazerem parte do grupo médio. 
 
 O projeto tem como objetivo o uso de modelos psicológicos baseados na Tese da Rebelião de Winnicott e na pirâmide de necessidades de Maslow, para fazer essa análise com mais do que apenas dados brutos, montando modelos comportamentais para estratificar os grupos ao qual o individuo pode pertencer, possibilitando uma predição mais acurada, capaz de analisar os casos outliers que no qual algoritmos anteriores ignorariam.
+
+(não-definitivo) Por fim, espera-se que os resultados do projeto possam contribuir para as esferas da sociedade que envolvem tal problemática.
